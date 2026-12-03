@@ -1,4 +1,4 @@
-*.js linguist-detectable=true
-*.css linguist-detectable=true
-*.html linguist-detectable=true
+*.js linguist-language=JavaScript
+*.css linguist-language=CSS
+*.html linguist-language=HTML
 *.sql linguist-detectable=true
